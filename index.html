@@ -20,6 +20,13 @@
 	
 
 	<style>
+		/* Disable native drag on the avatar so the slider can be swiped smoothly */
+		.hero .one-third img {
+			pointer-events: none;
+			user-select: none;
+			-webkit-user-drag: none;
+		}
+
 		/* Fix mobile layout for the hero section to prevent overlap */
 		@media (max-width: 991.98px) {
 			.owl-carousel.home-slider .slider-item,
